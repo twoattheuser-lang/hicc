@@ -1,0 +1,104 @@
+* {box-sizing:border-box}
+body {margin:0;color:#172433;font:14px Arial,"Noto Sans CJK KR","Malgun Gothic",sans-serif}
+.wrap {width:min(1170px,94%);margin:auto}
+.row,.brand,.tools,button,i {display:flex;align-items:center}
+.row {justify-content:space-between}
+a,button {color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:white;border:1px solid #e1e5e7;padding:0 12px;gap:8px}
+button:hover,button[aria-pressed=true] {background:#e4f6ef;color:#107b69}
+small,.digital,.label {font:11px Arial,sans-serif;letter-spacing:1.4px}
+h1,h2,h3,figure,ol,p {margin:0;padding:0}
+i {justify-content:center;font-style:normal}
+em {color:#e0504b;font-style:normal}
+/* 상단 메뉴 */
+.bar {background:#152437;color:#ccd6e0;font-size:11px;line-height:34px;letter-spacing:.4px}
+.mast {height:94px;position:relative}
+.brand {font:bold 36px Arial;letter-spacing:-2px}
+.brand i {background:#e35049;color:white;width:47px;height:47px;margin-right:10px;font-size:28px}
+.brand small {border-left:1px solid #ddd;padding-left:18px;margin-left:22px;letter-spacing:0;color:#91999e;font:11px "Noto Sans CJK KR",sans-serif}
+.digital {margin-left:auto;border:1px solid #ccd1d4;padding:8px 10px;font-size:10px}
+#search {border:none;margin:0 20px;padding:10px}
+.mast a {background:#192c40;color:white;padding:16px 18px;font:bold 13px/18px Arial,sans-serif;border:none}
+form {position:absolute;right:0;top:85%;background:white;padding:12px;box-shadow:0 3px 15px #13253726}
+form button {display:inline-block;padding:7px}
+input {padding:8px}
+nav {border-block:1px solid #e3e5e7}
+nav .row {justify-content:flex-start;gap:42px;font-size:15px;font-weight:bold;line-height:52px;white-space:nowrap}
+[aria-current] {color:#cf514e;box-shadow:inset 0 -3px}
+nav small {margin-left:auto;color:#687278}
+/* 기사 정보 */
+.path {height:84px;color:#90999f;font-size:12px;padding-bottom:10px}
+.label {color:#839095;letter-spacing:2.3px;line-height:30px}
+.label b {display:inline-block;background:#eaf6f2;color:#167f6e;padding:0 12px;margin-right:11px;font-size:13px;letter-spacing:.8px}
+h1 {font-size:46px;line-height:63px;letter-spacing:-1.5px;margin:15px 0 12px}
+.subtitle {font-size:19px;color:#626d73;letter-spacing:-.8px;line-height:32px}
+.meta {padding:31px 0 23px;justify-content:flex-start;border-bottom:1px solid #eee;color:#91999d;font-size:11px;line-height:21px}
+.meta i {background:#e3eeeb;color:#177965;width:42px;height:42px;border-radius:50%;font:bold 12px Arial;margin-right:12px}
+.meta b,.author b {color:#1e2932;font-size:14px}
+.tools {margin-left:auto;gap:3px}
+.tools button {height:34px;font-size:12px;color:#23313a;min-width:37px;justify-content:center;padding:0 10px}
+.tools img {width:16px}
+#save {margin-left:28px}
+/* 기사 본문 */
+.columns {display:grid;grid-template-columns:minmax(0,790px) 308px;gap:6.15%;margin:32px 0 73px}
+figure img {width:100%;display:block}
+figcaption,.note {font-size:12px;line-height:20px;color:#929a9e}
+figcaption {margin:12px 0 40px}
+section {font-size:18px;line-height:1.89;letter-spacing:-.55px;color:#313c45}
+.lead {font-size:1.11em;line-height:1.75;font-weight:bold;letter-spacing:-.8px;margin-bottom:28px}
+section h2 {font-size:1.44em;line-height:38px;margin:44px 0 26px;color:#182939;letter-spacing:-1px}
+blockquote {background:#f2f8f7;border-left:5px solid #168778;margin:32px 0 38px;padding:32px 25px 28px;font-size:1.16em;line-height:1.55;font-weight:bold;color:#223b43}
+blockquote small {display:block;color:#117c6f;font-weight:bold;margin:4px 0 20px}
+.note {margin:42px 0 43px}
+.tags {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:33px}
+.tags span {border:1px solid #e3e7e9;background:#fafbfc;padding:0 12px;font-size:12px;line-height:31px;color:#64717a}
+.author {border-top:1px solid #eee;padding-top:32px;justify-content:flex-start;color:#92999e;font-size:13px;line-height:23px}
+.author i {width:51px;height:51px;background:#183347;border-radius:6px;font:bold 28px Arial;color:white;margin-right:13px}
+.author a {margin-left:auto;font-weight:bold;color:#203f51;padding:8px 17px}
+/* 인기 기사와 뉴스레터 */
+aside {border-top:3px solid}
+aside>h2 {height:59px;font-size:18px;letter-spacing:-.7px;border-bottom:1px solid #ddd}
+aside h2 small {color:#929ba0}
+li {display:flex;gap:12px;border-bottom:1px solid #eee;color:#a0a7ac;font-size:11px;padding:22px 0;line-height:17px}
+li strong {flex:none;width:26px;color:#d5504c;font:bold 19px Arial;letter-spacing:-1px}
+li b {color:#128273}
+li h3 {color:#202c36;font-size:13.5px;line-height:21px;letter-spacing:-.45px;margin:7px 0}
+li img {width:76px;height:66px;object-fit:cover}
+#letter {margin:32px 0;padding:24px 25px 20px;background:radial-gradient(circle at 83% 15%,transparent 78px,#214055 79px 104px,transparent 105px),#172e45;color:#bfd0df;font-size:13px;line-height:22px}
+#letter small {color:#9cdecf;font-weight:bold}
+#letter h2 {font-size:24px;line-height:33px;color:white;margin:14px 0 10px;letter-spacing:-.8px}
+#letter button {width:100%;background:#b3f5d3;color:#133c39;font-weight:bold;height:50px;margin:24px 0 9px;padding:0 16px;border:0}
+sub {vertical-align:baseline;color:#92a7b8}
+.ad {height:170px;border:1px dashed #d8dcdf;background:#fbfcfd;text-align:center;padding-top:58px;color:#adb6bc;font-size:12px}
+.ad small {display:block;margin-bottom:12px}
+footer {height:164px;background:#142a3b;color:#acbdcb;font-size:13px;padding-top:40px;line-height:25px}
+footer .row {align-items:flex-start}
+footer strong {display:block;color:white;font:bold 28px Arial;letter-spacing:-1px;margin-bottom:11px}
+footer .row div:last-child {text-align:right;font-size:12px}
+footer small {font-size:10px;letter-spacing:.6px}
+output:not(:empty) {position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:14px;background:#152437;color:white;border-radius:6px;width:max-content;max-width:90%}
+@media(max-width:950px) {
+  .columns {grid-template-columns:100%;gap:42px}
+  nav small,.digital,.brand small {display:none}
+  nav .row {overflow:auto;gap:24px}
+  #search {margin-left:auto}
+}
+@media(max-width:650px) {
+  .wrap {width:91%}
+  .bar span,.path small {display:none}
+  .mast {height:72px}
+  .brand {font-size:24px}
+  .brand i {width:32px;height:32px;font-size:20px;margin-right:5px}
+  #search {margin-right:0;padding:6px}
+  .mast a {font-size:11px;padding:9px}
+  .path {height:60px}
+  .label {font-size:9px;letter-spacing:.7px}
+  .label b {font-size:10px;margin-right:4px;padding:0 6px}
+  h1 {font-size:7vw;letter-spacing:-1px;line-height:1.4}
+  .subtitle,section {font-size:16px;line-height:1.75}
+  .meta,.author,footer .row {flex-wrap:wrap;gap:10px}
+  .tools {margin:10px 0 0;width:100%}
+  #save {margin-left:auto}
+  .author a {margin:0}
+  footer {height:auto;padding:24px 0}
+  footer .row div:last-child {text-align:left}
+}
